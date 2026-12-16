@@ -1,0 +1,4 @@
+PyQt5>=5.15
+mysql-connector-python>=8.0
+matplotlib>=3.7
+pytest>=7.0
